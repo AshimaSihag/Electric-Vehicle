@@ -1,8 +1,5 @@
 Electric Vehicle (EV) Dashboard – Power BI
 📌 Project Overview
-<img width="1161" height="657" alt="image" src="https://github.com/user-attachments/assets/d37e111d-8775-4c74-ac9c-717b6ff41f82" />
-
-<img width="1162" height="653" alt="image" src="https://github.com/user-attachments/assets/31798610-b338-4db6-8815-a6166c782f40" />
 
 
 This project presents an interactive Power BI dashboard analyzing Electric Vehicle (EV) adoption trends across different dimensions such as vehicle type, model year, manufacturer, electric range, and clean fuel eligibility.
@@ -67,3 +64,7 @@ Data analytics portfolios
 Business intelligence case studies
 
 EV market analysis
+
+<img width="1161" height="657" alt="image" src="https://github.com/user-attachments/assets/d37e111d-8775-4c74-ac9c-717b6ff41f82" />
+
+<img width="1162" height="653" alt="image" src="https://github.com/user-attachments/assets/31798610-b338-4db6-8815-a6166c782f40" />
